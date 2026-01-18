@@ -1,0 +1,1 @@
+modules/ai-chat/components/ai-chat-sidebarpanel.tsx(515,87): error TS2339: Property 'inline' does not exist on type 'ClassAttributes<HTMLElement> & HTMLAttributes<HTMLElement> & ExtraProps'.
